@@ -1,1 +1,62 @@
 @import "tailwindcss";
+
+/* Article content styles */
+.prose-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.prose-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-content p {
+  color: #374151;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.prose-content li {
+  color: #374151;
+  line-height: 1.75;
+  margin-left: 1.5rem;
+  list-style-type: disc;
+  margin-bottom: 0.25rem;
+}
+
+.prose-content li.list-decimal {
+  list-style-type: decimal;
+}
+
+.prose-content strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.prose-content em {
+  font-style: italic;
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
