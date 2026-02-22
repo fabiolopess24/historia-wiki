@@ -24,19 +24,22 @@ The project is a fully functional history encyclopedia blog built with Next.js 1
 - [x] /timeline chronological article view
 - [x] Navigation header and footer with links
 - [x] Translated entire website to Portuguese (pt-PT)
+- [x] Added search functionality for articles
+- [x] Integrated global search bar in the header
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
 | `src/app/page.tsx` | Home page with hero + featured articles | ✅ Done |
-| `src/app/layout.tsx` | Root layout with nav + footer | ✅ Done |
+| `src/app/layout.tsx` | Root layout with nav + footer + search | ✅ Done |
 | `src/app/globals.css` | Global styles + prose-content CSS | ✅ Done |
-| `src/app/articles/page.tsx` | All articles listing | ✅ Done |
+| `src/app/articles/page.tsx` | All articles listing with search logic | ✅ Done |
 | `src/app/articles/[slug]/page.tsx` | Individual article (Wikipedia-style) | ✅ Done |
 | `src/app/categories/page.tsx` | Categories overview | ✅ Done |
 | `src/app/categories/[slug]/page.tsx` | Category article listing | ✅ Done |
 | `src/app/timeline/page.tsx` | Chronological timeline view | ✅ Done |
+| `src/components/Search.tsx` | Reusable search input component | ✅ Done |
 | `src/lib/articles.ts` | Articles + categories data | ✅ Done |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
@@ -51,61 +54,14 @@ The project is a fully functional history encyclopedia blog built with Next.js 1
 
 ## Current Focus
 
-Historia Wiki is complete and functional. Possible next steps:
+Historia Wiki is complete and functional with search and localization. Possible next steps:
 1. Add more articles
-2. Add search functionality
-3. Add a database for dynamic content
-
-## Quick Start Guide
-
-### To add a new page:
-
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
-
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+2. Add a database for dynamic content
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
+| 2026-02-22 | Added search functionality and global search bar |
+| 2026-02-22 | Translated entire website to Portuguese (pt-PT) |
 | Initial | Template created with base setup |

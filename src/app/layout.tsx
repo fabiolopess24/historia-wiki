@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import Search from "@/components/Search";
+import { Suspense } from "react";
 
 export const metadata: Metadata = {
   title: "Historia Wiki — A Enciclopédia de História",
@@ -22,25 +24,32 @@ export default function RootLayout({
         </div>
 
         {/* Header */}
-        <header className="bg-white border-b border-gray-200 shadow-sm">
+        <header className="bg-white border-b border-gray-200 shadow-sm sticky top-0 z-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex items-center justify-between h-16">
+            <div className="flex items-center justify-between h-16 gap-4">
               {/* Logo */}
-              <Link href="/" className="flex items-center gap-3 group">
+              <Link href="/" className="flex items-center gap-3 group shrink-0">
                 <div className="w-10 h-10 bg-amber-700 rounded-full flex items-center justify-center text-white font-bold text-lg group-hover:bg-amber-800 transition-colors">
                   H
                 </div>
-                <div>
+                <div className="hidden sm:block">
                   <span className="text-xl font-bold text-gray-900">Historia</span>
                   <span className="text-xl font-light text-amber-700"> Wiki</span>
                 </div>
               </Link>
 
+              {/* Search Bar - Global */}
+              <div className="flex-1 max-w-md hidden sm:block">
+                <Suspense fallback={<div className="h-9 bg-gray-100 animate-pulse rounded-md"></div>}>
+                  <Search />
+                </Suspense>
+              </div>
+
               {/* Navigation */}
-              <nav className="hidden md:flex items-center gap-6">
+              <nav className="flex items-center gap-4 md:gap-6">
                 <Link
                   href="/"
-                  className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
+                  className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors hidden md:block"
                 >
                   Início
                 </Link>
@@ -48,7 +57,7 @@ export default function RootLayout({
                   href="/articles"
                   className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
                 >
-                  Todos os Artigos
+                  Artigos
                 </Link>
                 <Link
                   href="/categories"
@@ -58,104 +67,85 @@ export default function RootLayout({
                 </Link>
                 <Link
                   href="/timeline"
-                  className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
+                  className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors hidden sm:block"
                 >
-                  Cronologia
+                  Linha do Tempo
                 </Link>
               </nav>
-
-              {/* Mobile menu hint */}
-              <div className="md:hidden text-gray-500 text-sm">
-                <Link href="/articles" className="hover:text-amber-700">
-                  Artigos
-                </Link>
-              </div>
+            </div>
+            
+            {/* Mobile Search Bar */}
+            <div className="pb-3 sm:hidden">
+              <Suspense fallback={<div className="h-9 bg-gray-100 animate-pulse rounded-md"></div>}>
+                <Search />
+              </Suspense>
             </div>
           </div>
         </header>
 
         {/* Main Content */}
-        <main className="flex-1">{children}</main>
+        <main className="flex-grow">{children}</main>
 
         {/* Footer */}
-        <footer className="bg-gray-800 text-gray-300 mt-16">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div>
-                <div className="flex items-center gap-2 mb-4">
-                  <div className="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold">
+        <footer className="bg-white border-t border-gray-200 py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+              <div className="col-span-1 md:col-span-2">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-8 h-8 bg-amber-700 rounded-full flex items-center justify-center text-white font-bold text-sm">
                     H
                   </div>
-                  <span className="text-white font-bold text-lg">Historia Wiki</span>
+                  <span className="text-lg font-bold text-gray-900">
+                    Historia<span className="font-light text-amber-700"> Wiki</span>
+                  </span>
                 </div>
-                <p className="text-sm text-gray-400 leading-relaxed">
-                  Uma enciclopédia gratuita dedicada a explorar a rica tapeçaria da história humana,
-                  das civilizações antigas à era moderna.
+                <p className="text-gray-500 text-sm max-w-xs">
+                  Dedicada a tornar o conhecimento histórico acessível a todos. Explore o passado para compreender o presente.
                 </p>
               </div>
-
               <div>
-                <h3 className="text-white font-semibold mb-4">Explorar</h3>
-                <ul className="space-y-2 text-sm">
+                <h4 className="font-bold text-gray-900 mb-4">Explorar</h4>
+                <ul className="space-y-2 text-sm text-gray-600">
                   <li>
-                    <Link href="/articles" className="hover:text-amber-400 transition-colors">
+                    <Link href="/articles" className="hover:text-amber-700">
                       Todos os Artigos
                     </Link>
                   </li>
                   <li>
-                    <Link href="/categories" className="hover:text-amber-400 transition-colors">
+                    <Link href="/categories" className="hover:text-amber-700">
                       Categorias
                     </Link>
                   </li>
                   <li>
-                    <Link href="/timeline" className="hover:text-amber-400 transition-colors">
-                      Linha do Tempo Histórica
+                    <Link href="/timeline" className="hover:text-amber-700">
+                      Linha do Tempo
                     </Link>
                   </li>
                 </ul>
               </div>
-
               <div>
-                <h3 className="text-white font-semibold mb-4">Períodos</h3>
-                <ul className="space-y-2 text-sm">
+                <h4 className="font-bold text-gray-900 mb-4">Sobre</h4>
+                <ul className="space-y-2 text-sm text-gray-600">
                   <li>
-                    <Link
-                      href="/categories/ancient"
-                      className="hover:text-amber-400 transition-colors"
-                    >
-                      História Antiga
+                    <Link href="#" className="hover:text-amber-700">
+                      Sobre Nós
                     </Link>
                   </li>
                   <li>
-                    <Link
-                      href="/categories/medieval"
-                      className="hover:text-amber-400 transition-colors"
-                    >
-                      História Medieval
+                    <Link href="#" className="hover:text-amber-700">
+                      Contribuir
                     </Link>
                   </li>
                   <li>
-                    <Link
-                      href="/categories/modern"
-                      className="hover:text-amber-400 transition-colors"
-                    >
-                      História Moderna
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/categories/contemporary"
-                      className="hover:text-amber-400 transition-colors"
-                    >
-                      História Contemporânea
+                    <Link href="#" className="hover:text-amber-700">
+                      Privacidade
                     </Link>
                   </li>
                 </ul>
               </div>
             </div>
-
-            <div className="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-500">
-              <p>© {new Date().getFullYear()} Historia Wiki. Conteúdo disponível sob licença aberta.</p>
+            <div className="border-t border-gray-100 mt-12 pt-8 text-center text-sm text-gray-400">
+              © {new Date().getFullYear()} Historia Wiki. Todo o conteúdo está disponível sob a licença CC BY-SA 3.0.
             </div>
           </div>
         </footer>

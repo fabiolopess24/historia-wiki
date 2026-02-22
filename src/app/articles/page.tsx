@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
+import Search from "@/components/Search";
+import { Suspense } from "react";
 
 const categoryColors: Record<string, string> = {
   ancient: "bg-amber-100 text-amber-800 border-amber-200",
@@ -22,7 +24,21 @@ export const metadata = {
   description: "Explore todos os artigos de história na Historia Wiki.",
 };
 
-export default function ArticlesPage() {
+interface ArticlesPageProps {
+  searchParams: Promise<{ q?: string }>;
+}
+
+export default async function ArticlesPage({ searchParams }: ArticlesPageProps) {
+  const { q: query } = await searchParams;
+  
+  const filteredArticles = query 
+    ? articles.filter(article => 
+        article.title.toLowerCase().includes(query.toLowerCase()) || 
+        article.summary.toLowerCase().includes(query.toLowerCase()) ||
+        article.content.toLowerCase().includes(query.toLowerCase())
+      )
+    : articles;
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       {/* Breadcrumb */}
@@ -34,10 +50,19 @@ export default function ArticlesPage() {
         <span className="text-gray-900">Todos os Artigos</span>
       </nav>
 
-      <div className="flex items-start justify-between mb-8">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
         <div>
-          <h1 className="text-3xl font-bold text-gray-900">Todos os Artigos</h1>
-          <p className="text-gray-500 mt-1">{articles.length} artigos em todos os períodos históricos</p>
+          <h1 className="text-3xl font-bold text-gray-900">
+            {query ? `Resultados para "${query}"` : "Todos os Artigos"}
+          </h1>
+          <p className="text-gray-500 mt-1">
+            {filteredArticles.length} {filteredArticles.length === 1 ? "artigo encontrado" : "artigos encontrados"}
+          </p>
+        </div>
+        <div className="w-full md:w-80">
+          <Suspense fallback={<div className="h-10 bg-gray-100 animate-pulse rounded-md"></div>}>
+            <Search />
+          </Suspense>
         </div>
       </div>
 
@@ -49,82 +74,93 @@ export default function ArticlesPage() {
             <div className="space-y-2">
               <Link
                 href="/articles"
-                className="flex items-center justify-between py-1.5 group"
+                className={`flex items-center justify-between px-3 py-2 rounded-lg text-sm transition-colors ${
+                  !query ? "bg-amber-50 text-amber-900 font-medium" : "text-gray-600 hover:bg-gray-50"
+                }`}
               >
-                <span className="text-sm text-amber-700 font-medium">Todos os períodos</span>
-                <span className="text-xs bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">
+                <span>Todos os períodos</span>
+                <span className="bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full text-xs">
                   {articles.length}
                 </span>
               </Link>
-              {categories.map((cat) => {
-                const count = articles.filter((a) => a.category === cat.slug).length;
-                return (
-                  <Link
-                    key={cat.slug}
-                    href={`/categories/${cat.slug}`}
-                    className="flex items-center justify-between py-1.5 group"
-                  >
-                    <div className="flex items-center gap-2">
-                      <div className={`w-2 h-2 rounded-full ${categoryDotColors[cat.slug]}`} />
-                      <span className="text-sm text-gray-700 group-hover:text-amber-700 transition-colors">
-                        {cat.name}
-                      </span>
-                    </div>
-                    <span className="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded-full">
-                      {count}
-                    </span>
-                  </Link>
-                );
-              })}
+              {categories.map((cat) => (
+                <Link
+                  key={cat.slug}
+                  href={`/categories/${cat.slug}`}
+                  className="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-gray-600 hover:bg-gray-50 transition-colors"
+                >
+                  <div className="flex items-center">
+                    <span className={`w-2 h-2 rounded-full mr-3 ${categoryDotColors[cat.slug] || "bg-gray-400"}`}></span>
+                    <span>{cat.name}</span>
+                  </div>
+                  <span className="bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full text-xs">
+                    {articles.filter((a) => a.category === cat.slug).length}
+                  </span>
+                </Link>
+              ))}
             </div>
           </div>
         </aside>
 
         {/* Articles Grid */}
         <div className="lg:col-span-3">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {articles.map((article) => {
-              const category = categories.find((c) => c.slug === article.category);
-              return (
+          {filteredArticles.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {filteredArticles.map((article) => (
                 <Link
                   key={article.slug}
                   href={`/articles/${article.slug}`}
-                  className="bg-white rounded-xl border border-gray-200 p-5 hover:border-amber-300 hover:shadow-md transition-all group"
+                  className="group bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-md transition-shadow"
                 >
-                  <div className="flex items-start justify-between mb-3">
-                    <span
-                      className={`text-xs font-semibold px-2 py-1 rounded-full border ${categoryColors[article.category]}`}
-                    >
-                      {category?.name}
-                    </span>
-                   <span className="text-xs text-gray-400">{article.readTime} min de leitura</span>
+                  <div className="p-6">
+                    <div className="flex items-center mb-3">
+                      <span
+                        className={`text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded border ${
+                          categoryColors[article.category] || "bg-gray-100 text-gray-800 border-gray-200"
+                        }`}
+                      >
+                        {categories.find((c) => c.slug === article.category)?.name}
+                      </span>
+                      <span className="mx-2 text-gray-300">•</span>
+                      <span className="text-xs text-gray-500">{article.period}</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-gray-900 group-hover:text-amber-700 transition-colors mb-2">
+                      {article.title}
+                    </h3>
+                    <p className="text-gray-600 text-sm line-clamp-3 mb-4">{article.summary}</p>
+                    <div className="flex items-center text-amber-700 text-sm font-medium">
+                      Ler artigo completo
+                      <svg
+                        className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                      </svg>
+                    </div>
                   </div>
-
-                  <h2 className="text-base font-bold text-gray-900 mb-2 group-hover:text-amber-700 transition-colors leading-snug">
-                    {article.title}
-                  </h2>
-
-                  <p className="text-sm text-gray-500 leading-relaxed line-clamp-2 mb-3">
-                    {article.summary}
-                  </p>
-
-                   <div className="flex items-center justify-between">
-                     <div className="flex flex-wrap gap-1">
-                       {article.tags.slice(0, 2).map((tag) => (
-                         <span
-                           key={tag}
-                           className="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded"
-                         >
-                           {tag}
-                         </span>
-                       ))}
-                     </div>
-                     <span className="text-xs text-gray-400">{article.period}</span>
-                   </div>
                 </Link>
-              );
-            })}
-          </div>
+              ))}
+            </div>
+          ) : (
+            <div className="bg-white rounded-xl border border-gray-200 p-12 text-center">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-gray-100 rounded-full mb-4">
+                <svg className="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Nenhum artigo encontrado</h3>
+              <p className="text-gray-500 mb-6">Não encontramos nenhum artigo correspondente à sua pesquisa &quot;{query}&quot;.</p>
+              <Link 
+                href="/articles"
+                className="inline-flex items-center px-4 py-2 bg-amber-700 text-white rounded-lg hover:bg-amber-800 transition-colors"
+              >
+                Ver todos os artigos
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </div>
