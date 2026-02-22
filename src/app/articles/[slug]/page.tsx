@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = getArticleBySlug(slug);
   if (!article) return { title: "Not Found" };
   return {
-    title: `${article.title} — Historia Wiki`,
+    title: `${article.title} — História Wiki`,
     description: article.summary,
   };
 }

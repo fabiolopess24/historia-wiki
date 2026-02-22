@@ -2,7 +2,7 @@ import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
 
 export const metadata = {
-  title: "Categorias — Historia Wiki",
+  title: "Categorias — História Wiki",
   description: "Explore artigos de história por período e categoria.",
 };
 

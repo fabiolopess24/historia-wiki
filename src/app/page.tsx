@@ -31,7 +31,7 @@ export default function HomePage() {
               Explore a História da <span className="text-amber-300">Humanidade</span>
             </h1>
             <p className="text-lg text-amber-100 mb-8 leading-relaxed">
-              Das primeiras civilizações à era moderna, a Historia Wiki é a sua enciclopédia
+              Das primeiras civilizações à era moderna, a História Wiki é a sua enciclopédia
               gratuita de história mundial. Descubra os eventos, as pessoas e as ideias que
               moldaram o nosso mundo.
             </p>

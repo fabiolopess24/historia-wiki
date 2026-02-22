@@ -45,12 +45,7 @@ The project is a fully functional history encyclopedia blog built with Next.js 1
 
 ## Articles Included
 
-1. Ancient Egypt (Ancient, 3100 BC – 30 BC)
-2. The Roman Empire (Ancient, 27 BC – 476 AD)
-3. The Black Death (Medieval, 1347–1351)
-4. The French Revolution (Modern, 1789–1799)
-5. World War II (Contemporary, 1939–1945)
-6. Ancient Greece (Ancient, 800 BC – 146 BC)
+(No articles currently included. The articles array has been emptied.)
 
 ## Current Focus
 

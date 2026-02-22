@@ -20,8 +20,8 @@ const categoryDotColors: Record<string, string> = {
 };
 
 export const metadata = {
-  title: "Todos os Artigos — Historia Wiki",
-  description: "Explore todos os artigos de história na Historia Wiki.",
+  title: "Todos os Artigos — História Wiki",
+  description: "Explore todos os artigos de história na História Wiki.",
 };
 
 interface ArticlesPageProps {

@@ -5,7 +5,7 @@ import Search from "@/components/Search";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "Historia Wiki — A Enciclopédia de História",
+  title: "História Wiki — A Enciclopédia de História",
   description:
     "Explore a rica tapeçaria da história humana. Das civilizações antigas aos eventos modernos, descubra as histórias que moldaram o nosso mundo.",
 };
@@ -20,7 +20,7 @@ export default function RootLayout({
       <body className="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
         {/* Top Banner */}
         <div className="bg-amber-700 text-amber-50 text-center text-xs py-1 px-4">
-          📜 Historia Wiki — Uma enciclopédia aberta e gratuita de história mundial
+          📜 História Wiki — Uma enciclopédia aberta e gratuita de história mundial
         </div>
 
         {/* Header */}
@@ -145,7 +145,7 @@ export default function RootLayout({
               </div>
             </div>
             <div className="border-t border-gray-100 mt-12 pt-8 text-center text-sm text-gray-400">
-              © {new Date().getFullYear()} Historia Wiki. Todo o conteúdo está disponível sob a licença CC BY-SA 3.0.
+              © {new Date().getFullYear()} História Wiki. Todo o conteúdo está disponível sob a licença CC BY-SA 3.0.
             </div>
           </div>
         </footer>

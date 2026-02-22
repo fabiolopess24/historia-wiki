@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const category = getCategoryBySlug(slug);
   if (!category) return { title: "Not Found" };
   return {
-    title: `${category.name} — Historia Wiki`,
+    title: `${category.name} — História Wiki`,
     description: category.description,
   };
 }

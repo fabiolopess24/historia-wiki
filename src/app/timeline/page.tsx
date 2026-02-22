@@ -2,7 +2,7 @@ import Link from "next/link";
 import { articles } from "@/lib/articles";
 
 export const metadata = {
-  title: "Linha do Tempo Histórica — Historia Wiki",
+  title: "Linha do Tempo Histórica — História Wiki",
   description: "Explore a história cronologicamente, da Antiguidade ao presente.",
 };
 
