@@ -3,9 +3,9 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Historia Wiki — The History Encyclopedia",
+  title: "Historia Wiki — A Enciclopédia de História",
   description:
-    "Explore the rich tapestry of human history. From ancient civilizations to modern events, discover the stories that shaped our world.",
+    "Explore a rica tapeçaria da história humana. Das civilizações antigas aos eventos modernos, descubra as histórias que moldaram o nosso mundo.",
 };
 
 export default function RootLayout({
@@ -14,11 +14,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="pt">
       <body className="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
         {/* Top Banner */}
         <div className="bg-amber-700 text-amber-50 text-center text-xs py-1 px-4">
-          📜 Historia Wiki — A free, open encyclopedia of world history
+          📜 Historia Wiki — Uma enciclopédia aberta e gratuita de história mundial
         </div>
 
         {/* Header */}
@@ -42,32 +42,32 @@ export default function RootLayout({
                   href="/"
                   className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
                 >
-                  Home
+                  Início
                 </Link>
                 <Link
                   href="/articles"
                   className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
                 >
-                  All Articles
+                  Todos os Artigos
                 </Link>
                 <Link
                   href="/categories"
                   className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
                 >
-                  Categories
+                  Categorias
                 </Link>
                 <Link
                   href="/timeline"
                   className="text-sm font-medium text-gray-600 hover:text-amber-700 transition-colors"
                 >
-                  Timeline
+                  Cronologia
                 </Link>
               </nav>
 
               {/* Mobile menu hint */}
               <div className="md:hidden text-gray-500 text-sm">
                 <Link href="/articles" className="hover:text-amber-700">
-                  Articles
+                  Artigos
                 </Link>
               </div>
             </div>
@@ -89,41 +89,41 @@ export default function RootLayout({
                   <span className="text-white font-bold text-lg">Historia Wiki</span>
                 </div>
                 <p className="text-sm text-gray-400 leading-relaxed">
-                  A free encyclopedia dedicated to exploring the rich tapestry of human history,
-                  from ancient civilizations to the modern era.
+                  Uma enciclopédia gratuita dedicada a explorar a rica tapeçaria da história humana,
+                  das civilizações antigas à era moderna.
                 </p>
               </div>
 
               <div>
-                <h3 className="text-white font-semibold mb-4">Explore</h3>
+                <h3 className="text-white font-semibold mb-4">Explorar</h3>
                 <ul className="space-y-2 text-sm">
                   <li>
                     <Link href="/articles" className="hover:text-amber-400 transition-colors">
-                      All Articles
+                      Todos os Artigos
                     </Link>
                   </li>
                   <li>
                     <Link href="/categories" className="hover:text-amber-400 transition-colors">
-                      Categories
+                      Categorias
                     </Link>
                   </li>
                   <li>
                     <Link href="/timeline" className="hover:text-amber-400 transition-colors">
-                      Historical Timeline
+                      Linha do Tempo Histórica
                     </Link>
                   </li>
                 </ul>
               </div>
 
               <div>
-                <h3 className="text-white font-semibold mb-4">Periods</h3>
+                <h3 className="text-white font-semibold mb-4">Períodos</h3>
                 <ul className="space-y-2 text-sm">
                   <li>
                     <Link
                       href="/categories/ancient"
                       className="hover:text-amber-400 transition-colors"
                     >
-                      Ancient History
+                      História Antiga
                     </Link>
                   </li>
                   <li>
@@ -131,7 +131,7 @@ export default function RootLayout({
                       href="/categories/medieval"
                       className="hover:text-amber-400 transition-colors"
                     >
-                      Medieval History
+                      História Medieval
                     </Link>
                   </li>
                   <li>
@@ -139,7 +139,7 @@ export default function RootLayout({
                       href="/categories/modern"
                       className="hover:text-amber-400 transition-colors"
                     >
-                      Modern History
+                      História Moderna
                     </Link>
                   </li>
                   <li>
@@ -147,7 +147,7 @@ export default function RootLayout({
                       href="/categories/contemporary"
                       className="hover:text-amber-400 transition-colors"
                     >
-                      Contemporary History
+                      História Contemporânea
                     </Link>
                   </li>
                 </ul>
@@ -155,7 +155,7 @@ export default function RootLayout({
             </div>
 
             <div className="border-t border-gray-700 mt-8 pt-8 text-center text-sm text-gray-500">
-              <p>© {new Date().getFullYear()} Historia Wiki. Content is available under open license.</p>
+              <p>© {new Date().getFullYear()} Historia Wiki. Conteúdo disponível sob licença aberta.</p>
             </div>
           </div>
         </footer>

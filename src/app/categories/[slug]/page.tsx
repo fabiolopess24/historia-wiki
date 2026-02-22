@@ -63,11 +63,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           {/* Breadcrumb */}
           <nav className="text-sm text-white/60 mb-6">
             <Link href="/" className="hover:text-white transition-colors">
-              Home
+              Início
             </Link>
             <span className="mx-2">›</span>
             <Link href="/categories" className="hover:text-white transition-colors">
-              Categories
+              Categorias
             </Link>
             <span className="mx-2">›</span>
             <span className="text-white">{category.name}</span>
@@ -76,7 +76,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           <h1 className="text-3xl sm:text-4xl font-bold mb-3">{category.name}</h1>
           <p className="text-white/80 text-lg max-w-2xl leading-relaxed">{category.description}</p>
           <div className="mt-4 text-white/60 text-sm">
-            {categoryArticles.length} article{categoryArticles.length !== 1 ? "s" : ""} in this category
+            {categoryArticles.length} artigo{categoryArticles.length !== 1 ? "s" : ""} nesta categoria
           </div>
         </div>
       </div>
@@ -87,9 +87,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           <div className="lg:col-span-3">
             {categoryArticles.length === 0 ? (
               <div className="text-center py-16 text-gray-500">
-                <p className="text-lg">No articles in this category yet.</p>
+                <p className="text-lg">Ainda não há artigos nesta categoria.</p>
                 <Link href="/articles" className="text-amber-700 hover:underline mt-2 block">
-                  Browse all articles
+                  Ver todos os artigos
                 </Link>
               </div>
             ) : (
@@ -106,16 +106,16 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                       >
                         {article.period}
                       </span>
-                      <span className="text-xs text-gray-400">{article.readTime} min read</span>
+                       <span className="text-xs text-gray-400">{article.readTime} min de leitura</span>
                     </div>
 
                     <h2 className="text-base font-bold text-gray-900 mb-2 group-hover:text-amber-700 transition-colors leading-snug">
                       {article.title}
                     </h2>
 
-                    <p className="text-sm text-gray-500 leading-relaxed line-clamp-3 mb-3">
-                      {article.summary}
-                    </p>
+                     <p className="text-sm text-gray-500 leading-relaxed line-clamp-3 mb-3">
+                       {article.summary}
+                     </p>
 
                     <div className="flex flex-wrap gap-1">
                       {article.tags.slice(0, 3).map((tag) => (
@@ -138,7 +138,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             {/* Other Categories */}
             <div className="bg-white rounded-xl border border-gray-200 p-5">
               <h3 className="font-bold text-gray-900 mb-4 text-sm uppercase tracking-wide">
-                Other Periods
+                Outros períodos
               </h3>
               <div className="space-y-2">
                 {categories
@@ -168,7 +168,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
               href="/articles"
               className="block bg-amber-50 border border-amber-200 rounded-xl p-4 text-center hover:bg-amber-100 transition-colors"
             >
-              <span className="text-amber-800 font-semibold text-sm">View All Articles →</span>
+              <span className="text-amber-800 font-semibold text-sm">Ver todos os artigos →</span>
             </Link>
           </aside>
         </div>

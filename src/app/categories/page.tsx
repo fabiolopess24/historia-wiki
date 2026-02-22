@@ -2,8 +2,8 @@ import Link from "next/link";
 import { articles, categories } from "@/lib/articles";
 
 export const metadata = {
-  title: "Categories — Historia Wiki",
-  description: "Browse history articles by period and category.",
+  title: "Categorias — Historia Wiki",
+  description: "Explore artigos de história por período e categoria.",
 };
 
 const categoryStyles: Record<string, { bg: string; border: string; badge: string; icon: string }> = {
@@ -45,16 +45,16 @@ export default function CategoriesPage() {
       {/* Breadcrumb */}
       <nav className="text-sm text-gray-500 mb-6">
         <Link href="/" className="hover:text-amber-700">
-          Home
+          Início
         </Link>
         <span className="mx-2">›</span>
-        <span className="text-gray-900">Categories</span>
+        <span className="text-gray-900">Categorias</span>
       </nav>
 
       <div className="mb-10">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Browse by Historical Period</h1>
+        <h1 className="text-3xl font-bold text-gray-900 mb-2">Explorar por período histórico</h1>
         <p className="text-gray-500">
-          Explore {articles.length} articles organized across {categories.length} historical periods.
+          Explore {articles.length} artigos organizados em {categories.length} períodos históricos.
         </p>
       </div>
 
@@ -78,7 +78,7 @@ export default function CategoriesPage() {
                   </h2>
                 </div>
                 <span className={`text-sm font-semibold px-3 py-1 rounded-full ${style.badge}`}>
-                  {catArticles.length} articles
+                  {catArticles.length} artigos
                 </span>
               </div>
 
@@ -93,7 +93,7 @@ export default function CategoriesPage() {
                 ))}
                 {catArticles.length > 3 && (
                   <div className="text-sm text-amber-700 font-medium mt-2">
-                    +{catArticles.length - 3} more articles →
+                    +{catArticles.length - 3} artigos adicionais →
                   </div>
                 )}
               </div>
@@ -104,7 +104,7 @@ export default function CategoriesPage() {
 
       {/* Timeline Overview */}
       <section className="bg-white rounded-xl border border-gray-200 p-8">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Historical Timeline</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Linha do tempo histórica</h2>
         <div className="relative">
           <div className="absolute left-4 top-0 bottom-0 w-0.5 bg-amber-200" />
           <div className="space-y-6">

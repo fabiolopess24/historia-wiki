@@ -21,32 +21,33 @@ export type Category = {
 export const categories: Category[] = [
   {
     slug: "ancient",
-    name: "Ancient History",
-    description: "Civilizations and events from the earliest human societies to the fall of the Western Roman Empire (476 AD).",
+    name: "História Antiga",
+    description:
+      "Civilizações e eventos desde as primeiras sociedades humanas até à queda do Império Romano do Ocidente (476 d.C.).",
     color: "amber",
   },
   {
     slug: "medieval",
-    name: "Medieval History",
-    description: "The Middle Ages, from the fall of Rome to the beginning of the Renaissance (476–1500 AD).",
+    name: "História Medieval",
+    description: "A Idade Média, da queda de Roma ao início do Renascimento (476–1500 d.C.).",
     color: "green",
   },
   {
     slug: "modern",
-    name: "Modern History",
-    description: "From the Renaissance and Age of Exploration to the 19th century.",
+    name: "História Moderna",
+    description: "Do Renascimento e da Era das Descobertas até ao século XIX.",
     color: "blue",
   },
   {
     slug: "contemporary",
-    name: "Contemporary History",
-    description: "Events and developments from the 20th century to the present day.",
+    name: "História Contemporânea",
+    description: "Eventos e transformações do século XX até aos dias de hoje.",
     color: "red",
   },
   {
     slug: "civilizations",
-    name: "Civilizations",
-    description: "In-depth looks at the great civilizations that shaped human history.",
+    name: "Civilizações",
+    description: "Olhares aprofundados sobre as grandes civilizações que moldaram a história humana.",
     color: "purple",
   },
 ];
@@ -54,392 +55,388 @@ export const categories: Category[] = [
 export const articles: Article[] = [
   {
     slug: "ancient-egypt",
-    title: "Ancient Egypt: The Land of the Pharaohs",
+    title: "Egito Antigo: A Terra dos Faraós",
     summary:
-      "Ancient Egypt was one of the world's earliest and longest-lasting civilizations, flourishing along the Nile River for over 3,000 years.",
+      "O Egito Antigo foi uma das primeiras e mais duradouras civilizações do mundo, florescendo ao longo do rio Nilo durante mais de 3.000 anos.",
     content: `
-## Overview
+## Visão geral
 
-Ancient Egypt was a civilization in northeastern Africa, concentrated along the lower reaches of the Nile River. It is one of the world's earliest and longest-lasting civilizations, flourishing for over 3,000 years — from around 3100 BC to 30 BC.
+O Egito Antigo foi uma civilização do nordeste de África, concentrada no baixo curso do rio Nilo. É uma das civilizações mais antigas e duradouras do mundo, florescendo durante mais de 3.000 anos — de cerca de 3100 a.C. a 30 a.C.
 
-## The Nile: Lifeline of Civilization
+## O Nilo: fonte de vida
 
-The Nile River was the foundation of Egyptian civilization. Its annual floods deposited rich silt along the riverbanks, creating fertile land in an otherwise arid desert. This predictable flooding allowed Egyptians to develop agriculture, which in turn supported a complex society.
+O rio Nilo foi a base da civilização egípcia. As suas cheias anuais depositavam limo fértil nas margens, criando terra arável num deserto árido. Esta previsibilidade permitiu desenvolver a agricultura, sustentando uma sociedade complexa.
 
-The Egyptians divided their land into **Kemet** (the Black Land — fertile soil near the Nile) and **Deshret** (the Red Land — the barren desert). This duality shaped their worldview and religion.
+Os egípcios dividiam o território em **Kemet** (Terra Negra — solo fértil junto ao Nilo) e **Deshret** (Terra Vermelha — o deserto árido). Esta dualidade moldou a sua visão do mundo e a religião.
 
-## The Pharaohs
+## Os faraós
 
-The pharaoh was the supreme ruler of Egypt, considered both a god and a king. The pharaoh was believed to be the earthly embodiment of Horus, the falcon god, and upon death became Osiris, god of the underworld.
+O faraó era o governante supremo do Egito, considerado simultaneamente deus e rei. Acreditava-se que era a encarnação terrena de Hórus, o deus-falcão, e após a morte tornava-se Osíris, deus do submundo.
 
-Some of the most famous pharaohs include:
+Alguns dos faraós mais famosos incluem:
 
-- **Narmer (c. 3100 BC)** — traditionally credited with unifying Upper and Lower Egypt
-- **Khufu (c. 2589–2566 BC)** — builder of the Great Pyramid of Giza
-- **Hatshepsut (c. 1507–1458 BC)** — one of Egypt's most successful female pharaohs
-- **Ramesses II (c. 1279–1213 BC)** — known as Ramesses the Great, one of Egypt's most celebrated rulers
-- **Cleopatra VII (51–30 BC)** — the last active ruler of the Ptolemaic Kingdom
+- **Narmer (c. 3100 a.C.)** — tradicionalmente creditado com a unificação do Alto e Baixo Egito
+- **Quéops (c. 2589–2566 a.C.)** — construtor da Grande Pirâmide de Gizé
+- **Hatshepsut (c. 1507–1458 a.C.)** — uma das faraós mais bem-sucedidas
+- **Ramessés II (c. 1279–1213 a.C.)** — Ramessés, o Grande, um dos governantes mais célebres
+- **Cleópatra VII (51–30 a.C.)** — a última governante ativa do Reino Ptolemaico
 
-## The Pyramids
+## As pirâmides
 
-The pyramids are perhaps the most iconic symbols of ancient Egypt. Built as tombs for pharaohs and their consorts, they were designed to protect the body and possessions of the deceased for eternity.
+As pirâmides são talvez o símbolo mais icónico do Egito Antigo. Construídas como túmulos para faraós e consortes, foram concebidas para proteger o corpo e os bens do falecido por toda a eternidade.
 
-The **Great Pyramid of Giza**, built for Pharaoh Khufu, is the oldest of the Seven Wonders of the Ancient World and the only one still largely intact. It was constructed using approximately 2.3 million stone blocks, each weighing an average of 2.5 to 15 tons.
+A **Grande Pirâmide de Gizé**, erguida para o faraó Quéops, é a mais antiga das Sete Maravilhas do Mundo Antigo e a única ainda em grande parte intacta. Foi construída com cerca de 2,3 milhões de blocos de pedra, cada um com 2,5 a 15 toneladas.
 
-## Religion and the Afterlife
+## Religião e vida após a morte
 
-Religion permeated every aspect of Egyptian life. The Egyptians believed in a complex pantheon of gods and goddesses, each representing natural forces or aspects of human experience.
+A religião permeava toda a vida egípcia. Os egípcios acreditavam num panteão complexo de deuses e deusas, cada um representando forças naturais ou aspetos da experiência humana.
 
-Central to Egyptian religion was the belief in the **afterlife**. Egyptians believed that after death, the soul (ka) would journey to the underworld, where it would be judged by Osiris. If found worthy, the soul would live eternally in the Field of Reeds — a paradise mirroring Egypt itself.
+Central na religião egípcia estava a crença na **vida após a morte**. Depois de morrer, a alma (ka) viajaria ao submundo para ser julgada por Osíris. Se fosse considerada digna, viveria eternamente no Campo de Juncos — um paraíso que espelhava o próprio Egito.
 
-This belief drove the practice of **mummification** — the preservation of the body so the soul could return to it.
+Esta crença sustentou a prática da **mumificação** — preservar o corpo para que a alma pudesse regressar a ele.
 
-## Writing: Hieroglyphics
+## Escrita: hieróglifos
 
-The Egyptians developed one of the world's earliest writing systems: **hieroglyphics**. This system used pictorial symbols to represent sounds, words, and ideas. It was used for religious texts, royal decrees, and monumental inscriptions.
+Os egípcios desenvolveram um dos primeiros sistemas de escrita do mundo: os **hieróglifos**. Este sistema usava símbolos pictóricos para representar sons, palavras e ideias. Era usado em textos religiosos, decretos reais e inscrições monumentais.
 
-The **Rosetta Stone**, discovered in 1799, was key to deciphering hieroglyphics. It contained the same text in three scripts: hieroglyphics, Demotic, and Greek, allowing scholars to finally decode the ancient language.
+A **Pedra de Roseta**, descoberta em 1799, foi a chave para decifrar os hieróglifos. Continha o mesmo texto em três escritas — hieróglifos, demótico e grego — permitindo aos estudiosos decifrar a língua antiga.
 
-## Legacy
+## Legado
 
-Ancient Egypt's influence on world civilization is immeasurable. Its art, architecture, religion, and governance influenced the Greeks, Romans, and countless subsequent cultures. Today, Egypt's monuments continue to inspire wonder and attract millions of visitors each year.
+A influência do Egito Antigo na civilização mundial é imensurável. A sua arte, arquitetura, religião e governação influenciaram gregos, romanos e inúmeras culturas posteriores. Hoje, os monumentos egípcios continuam a inspirar admiração e a atrair milhões de visitantes todos os anos.
     `,
     category: "ancient",
-    period: "3100 BC – 30 BC",
+    period: "3100 a.C. – 30 a.C.",
     date: "2024-01-15",
     readTime: 8,
-    tags: ["Egypt", "Pharaohs", "Pyramids", "Nile", "Hieroglyphics"],
+    tags: ["Egito", "Faraós", "Pirâmides", "Nilo", "Hieróglifos"],
   },
   {
     slug: "roman-empire",
-    title: "The Roman Empire: Masters of the Ancient World",
+    title: "O Império Romano: Mestres do Mundo Antigo",
     summary:
-      "At its height, the Roman Empire controlled territory stretching from Britain to Mesopotamia, leaving an indelible mark on Western civilization.",
+      "No auge, o Império Romano controlou territórios da Britânia à Mesopotâmia, deixando uma marca indelével na civilização ocidental.",
     content: `
-## Overview
+## Visão geral
 
-The Roman Empire was the post-Republican period of ancient Rome. It was characterized by an autocratic form of government and large territorial holdings around the Mediterranean Sea in Europe, North Africa, and Western Asia.
+O Império Romano corresponde ao período pós-republicano de Roma. Caracterizou-se por um governo autocrático e vastos domínios territoriais em torno do mar Mediterrâneo, na Europa, Norte de África e Ásia Ocidental.
 
-## From Republic to Empire
+## Da República ao Império
 
-Rome began as a small city-state on the banks of the Tiber River in central Italy. Through centuries of conquest and political evolution, it grew into a republic and then an empire that dominated the known world.
+Roma começou como uma pequena cidade-estado nas margens do rio Tibre, na Itália central. Após séculos de conquistas e evolução política, tornou-se uma república e depois um império que dominou o mundo conhecido.
 
-The transition from Republic to Empire came through a series of civil wars. **Julius Caesar**, though never officially emperor, played a pivotal role. His assassination in 44 BC led to further conflict, ultimately resulting in his adopted son **Augustus** becoming the first Roman Emperor in 27 BC.
+A transição de República para Império deu-se através de uma série de guerras civis. **Júlio César**, embora nunca tenha sido oficialmente imperador, desempenhou um papel decisivo. O seu assassínio em 44 a.C. provocou mais conflitos, culminando com o seu filho adotivo **Augusto** a tornar-se o primeiro imperador em 27 a.C.
 
-## The Pax Romana
+## A Pax Romana
 
-The period from Augustus's reign to the death of Marcus Aurelius (27 BC – 180 AD) is known as the **Pax Romana** (Roman Peace). During this roughly 200-year period, the empire experienced relative peace and stability, allowing for tremendous economic and cultural flourishing.
+O período que vai do reinado de Augusto até à morte de Marco Aurélio (27 a.C. – 180 d.C.) é conhecido como **Pax Romana** (Paz Romana). Durante estes cerca de 200 anos, o império viveu relativa paz e estabilidade, permitindo grande prosperidade económica e cultural.
 
-At its greatest extent under Emperor Trajan (117 AD), the Roman Empire covered approximately 5 million square kilometers and had a population of 70 million people — about 21% of the world's population at the time.
+Na sua maior extensão, sob o imperador Trajano (117 d.C.), o Império Romano abrangia cerca de 5 milhões de km² e tinha 70 milhões de habitantes — aproximadamente 21% da população mundial à época.
 
-## Engineering and Architecture
+## Engenharia e arquitetura
 
-The Romans were master engineers. Their innovations include:
+Os romanos eram mestres engenheiros. Entre as suas inovações estão:
 
-- **Aqueducts** — carrying fresh water to cities across the empire
-- **Roads** — over 400,000 km of roads connected the empire (the origin of "all roads lead to Rome")
-- **The Colosseum** — an amphitheater seating 50,000–80,000 spectators
-- **The Pantheon** — a temple with a concrete dome that remained the world's largest for 1,300 years
-- **Concrete** — the Romans invented a form of concrete that has proven more durable than modern concrete
+- **Aquedutos** — conduziam água potável para cidades em todo o império
+- **Estradas** — mais de 400.000 km de vias ligavam o império (daí a expressão "todos os caminhos vão dar a Roma")
+- **O Coliseu** — anfiteatro com capacidade para 50.000–80.000 espectadores
+- **O Panteão** — templo com uma cúpula de betão que foi a maior do mundo durante 1.300 anos
+- **Betão** — os romanos inventaram um tipo de betão mais durável do que muitos modernos
 
-## Law and Governance
+## Direito e governação
 
-Roman law is one of Rome's most enduring legacies. The concept of **innocent until proven guilty**, the right to face one's accuser, and many other legal principles trace their origins to Roman law. The legal systems of most Western countries are built on Roman foundations.
+O direito romano é um dos legados mais duradouros de Roma. Conceitos como **inocente até prova em contrário**, o direito de enfrentar o acusador e muitos outros princípios jurídicos têm origem romana. Os sistemas legais de grande parte do Ocidente assentam em bases romanas.
 
-## The Fall of Rome
+## A queda de Roma
 
-The Western Roman Empire fell in 476 AD when the Germanic chieftain Odoacer deposed the last Roman emperor, Romulus Augustulus. Historians debate the causes, but contributing factors include:
+O Império Romano do Ocidente caiu em 476 d.C., quando o chefe germânico Odoacro depôs o último imperador, Rómulo Augústulo. As causas são debatidas, mas incluem:
 
-- Military overextension
-- Economic troubles and overreliance on slave labor
-- Political instability and corruption
-- Migrations and invasions by Germanic tribes
-- The rise of Christianity changing traditional Roman values
+- Sobre-extensão militar
+- Problemas económicos e dependência excessiva de mão de obra escrava
+- Instabilidade política e corrupção
+- Migrações e invasões de povos germânicos
+- Ascensão do Cristianismo, alterando valores tradicionais romanos
 
-The **Eastern Roman Empire** (Byzantine Empire) survived for nearly another thousand years, finally falling to the Ottoman Turks in 1453 AD.
+O **Império Romano do Oriente** (Império Bizantino) sobreviveu quase mais mil anos, caindo perante os otomanos em 1453 d.C.
 
-## Legacy
+## Legado
 
-Rome's influence on Western civilization is profound and pervasive. Latin evolved into the Romance languages (Spanish, French, Italian, Portuguese, Romanian). Roman law forms the basis of legal systems worldwide. Roman architecture inspired the Renaissance and beyond. The Catholic Church, centered in Rome, carried Roman administrative structures into the medieval world.
+A influência de Roma na civilização ocidental é profunda e omnipresente. O latim evoluiu para as línguas românicas (português, espanhol, francês, italiano, romeno). O direito romano baseia sistemas legais em todo o mundo. A arquitetura romana inspirou o Renascimento e além. A Igreja Católica, centrada em Roma, levou estruturas administrativas romanas para a Idade Média.
     `,
     category: "ancient",
-    period: "27 BC – 476 AD",
+    period: "27 a.C. – 476 d.C.",
     date: "2024-01-20",
     readTime: 9,
-    tags: ["Rome", "Caesar", "Augustus", "Empire", "Pax Romana"],
+    tags: ["Roma", "César", "Augusto", "Império", "Pax Romana"],
   },
   {
     slug: "black-death",
-    title: "The Black Death: Europe's Deadliest Pandemic",
+    title: "A Peste Negra: A pandemia mais mortal da Europa",
     summary:
-      "The Black Death of 1347–1351 killed an estimated 30–60% of Europe's population, fundamentally transforming medieval society.",
+      "A Peste Negra de 1347–1351 matou entre 30% e 60% da população europeia, transformando profundamente a sociedade medieval.",
     content: `
-## Overview
+## Visão geral
 
-The Black Death was one of the most devastating pandemics in human history, resulting in the deaths of 75–200 million people in Eurasia and North Africa, peaking in Europe from 1347 to 1351. The bacterium *Yersinia pestis* is believed to have been the cause.
+A Peste Negra foi uma das pandemias mais devastadoras da história, causando 75–200 milhões de mortes na Eurásia e no Norte de África, com pico na Europa entre 1347 e 1351. A bactéria *Yersinia pestis* é apontada como causa.
 
-## Origins and Spread
+## Origem e propagação
 
-The plague likely originated in Central Asia, possibly in the steppes of what is now Kyrgyzstan, in the 1330s. It traveled westward along trade routes, reaching the Crimea by 1347.
+Provavelmente teve origem na Ásia Central, talvez nas estepes do atual Quirguistão, na década de 1330. Seguiu para oeste pelas rotas comerciais, alcançando a Crimeia em 1347.
 
-From Crimea, it was carried by Genoese merchant ships to Sicily and then spread rapidly throughout Europe. Within three years, it had swept through most of the continent, leaving devastation in its wake.
+Da Crimeia, chegou em navios mercantes genoveses à Sicília e espalhou-se rapidamente pela Europa. Em três anos, varreu grande parte do continente, deixando devastação.
 
-## The Three Forms of Plague
+## As três formas de peste
 
-The Black Death manifested in three forms:
+A Peste Negra manifestava-se em três formas:
 
-1. **Bubonic Plague** — the most common form, characterized by swollen lymph nodes (buboes) in the groin, armpit, or neck. Transmitted by flea bites. Mortality rate: 30–60%.
+1. **Peste bubónica** — a mais comum, com gânglios inchados (bubões) na virilha, axilas ou pescoço. Transmitida por picadas de pulga. Mortalidade: 30–60%.
 
-2. **Septicemic Plague** — infection of the bloodstream, causing skin to turn black (giving the disease its name). Nearly always fatal.
+2. **Peste septicémica** — infeção na corrente sanguínea, escurecendo a pele (origem do nome). Quase sempre fatal.
 
-3. **Pneumonic Plague** — infection of the lungs, spread through respiratory droplets. The most contagious form, with near 100% mortality if untreated.
+3. **Peste pneumónica** — infeção nos pulmões, transmitida por gotículas respiratórias. A forma mais contagiosa, com mortalidade perto de 100% sem tratamento.
 
-## Impact on Europe
+## Impacto na Europa
 
-The demographic impact was catastrophic. Europe's population, which had been around 75 million before the plague, fell to perhaps 50 million by 1400. Some regions lost 60–70% of their population.
+O impacto demográfico foi catastrófico. A população europeia, cerca de 75 milhões antes da peste, desceu para aproximadamente 50 milhões em 1400. Algumas regiões perderam 60–70% dos habitantes.
 
-### Social Consequences
+### Consequências sociais
 
-The massive population loss had profound social effects:
+- **Escassez de mão de obra** — com tantos mortos, os camponeses sobreviventes puderam exigir melhores salários e condições, acelerando o declínio do feudalismo
+- **Autoridade da Igreja enfraquecida** — a incapacidade de explicar ou travar a peste levou muitos a questionar a Igreja
+- **Movimento dos flagelantes** — grupos de penitentes chicoteavam-se em público, vendo a peste como castigo divino
+- **Perseguição aos judeus** — falsamente acusados de envenenar poços, foram massacrados em várias regiões
 
-- **Labor shortage** — with so many workers dead, surviving peasants could demand better wages and conditions, accelerating the decline of feudalism
-- **Church authority weakened** — the Church's inability to explain or stop the plague led many to question its authority
-- **Flagellant movement** — groups of people whipped themselves publicly as penance, believing the plague was God's punishment
-- **Jewish persecution** — Jews were falsely blamed for poisoning wells and massacred across Europe
+### Consequências económicas
 
-### Economic Consequences
+Paradoxalmente, muitos sobreviventes ficaram em melhor situação económica. Com menos pessoas, havia mais terra, comida e recursos por pessoa. Os salários subiram e o nível de vida de muitos camponeses melhorou.
 
-Paradoxically, survivors often found themselves better off economically. With fewer people, there was more land, food, and resources per person. Wages rose, and the standard of living for many peasants improved.
+## Compreensão médica
 
-## Medical Understanding
+A medicina medieval era impotente perante a peste. Sem conhecimento de germes, os médicos atribuíam a doença a "mau ar" (miasma), a eventos astrológicos ou a castigo divino.
 
-Medieval medicine was powerless against the plague. Physicians had no understanding of germ theory and attributed the disease to "bad air" (miasma), astrological events, or divine punishment.
+Os tratamentos incluíam sangrias, queimar ervas aromáticas e aplicar galinhas vivas nos bubões. Nada disso resultava.
 
-Treatments included bloodletting, burning aromatic herbs, and applying live chickens to the buboes. None were effective.
+## Legado
 
-## Legacy
+A Peste Negra transformou profundamente a sociedade europeia:
 
-The Black Death fundamentally transformed European society:
+- Acelerou o fim do feudalismo
+- Contribuiu para o Renascimento ao abalar as antigas estruturas sociais
+- Impulsionou avanços em saúde pública e práticas de quarentena
+- Influenciou profundamente a arte e a literatura, com a **Dança da Morte** (Danse Macabre) a tornar-se tema central
+- Pode ter contribuído para a Reforma Protestante ao enfraquecer a autoridade da Igreja
 
-- It accelerated the end of feudalism
-- It contributed to the Renaissance by disrupting old social orders
-- It led to advances in public health and quarantine practices
-- It profoundly influenced art and literature, with the **Dance of Death** (Danse Macabre) becoming a major artistic theme
-- It may have contributed to the Protestant Reformation by weakening the Catholic Church's authority
-
-The plague returned repeatedly throughout the following centuries, with major outbreaks in 1361, 1369, and continuing into the 17th century.
+A peste regressou várias vezes nos séculos seguintes, com grandes surtos em 1361, 1369 e até ao século XVII.
     `,
     category: "medieval",
     period: "1347–1351",
     date: "2024-02-01",
     readTime: 7,
-    tags: ["Black Death", "Plague", "Medieval", "Pandemic", "Europe"],
+    tags: ["Peste Negra", "Peste", "Medieval", "Pandemia", "Europa"],
   },
   {
     slug: "french-revolution",
-    title: "The French Revolution: Liberty, Equality, Fraternity",
+    title: "A Revolução Francesa: Liberdade, Igualdade, Fraternidade",
     summary:
-      "The French Revolution (1789–1799) was a period of radical political and societal change that overthrew the monarchy and established a republic.",
+      "A Revolução Francesa (1789–1799) foi um período de mudanças políticas e sociais radicais que derrubou a monarquia e instaurou uma república.",
     content: `
-## Overview
+## Visão geral
 
-The French Revolution was a period of radical political and societal change in France that began with the Estates General of 1789 and ended with the formation of the French Consulate in November 1799. Many of its ideas are considered fundamental principles of liberal democracy.
+A Revolução Francesa foi um período de mudança política e social radical em França que começou com os Estados Gerais de 1789 e terminou com a formação do Consulado em novembro de 1799. Muitas das suas ideias são hoje princípios fundamentais da democracia liberal.
 
-## Causes
+## Causas
 
-The Revolution had multiple causes:
+### Crise financeira
+França estava praticamente falida após anos de guerras dispendiosas, incluindo o apoio à Revolução Americana. O sistema fiscal era profundamente injusto — nobreza e clero eram em grande parte isentos, enquanto o peso recaía sobre o povo.
 
-### Financial Crisis
-France was essentially bankrupt after years of costly wars, including support for the American Revolution. The tax system was deeply unfair — the nobility and clergy were largely exempt, while the burden fell on the peasantry.
+### Desigualdade social
+A sociedade francesa estava dividida em três Estados:
+- **Primeiro Estado**: o clero (0,5% da população, detinha 10% das terras)
+- **Segundo Estado**: a nobreza (1,5% da população, detinha 25% das terras)
+- **Terceiro Estado**: todos os restantes (98% da população)
 
-### Social Inequality
-French society was divided into three estates:
-- **First Estate**: The clergy (0.5% of population, owned 10% of land)
-- **Second Estate**: The nobility (1.5% of population, owned 25% of land)
-- **Third Estate**: Everyone else (98% of population)
+### Ideias iluministas
+Filósofos como Voltaire, Rousseau e Montesquieu difundiram ideias sobre direitos naturais, soberania popular e contrato social. Estas ideias inspiraram exigências de reforma política.
 
-### Enlightenment Ideas
-Philosophers like Voltaire, Rousseau, and Montesquieu had spread ideas about natural rights, popular sovereignty, and the social contract. These ideas inspired demands for political reform.
+### Escassez de alimentos
+Más colheitas em 1788 provocaram falta de pão e preços altíssimos. Povo com fome é povo revoltado.
 
-### Food Shortages
-Poor harvests in 1788 led to bread shortages and soaring prices. Hungry people are angry people.
+## Eventos-chave
 
-## Key Events
+### A Tomada da Bastilha (14 de julho de 1789)
+A Bastilha era uma fortaleza-prisão real, símbolo do despotismo. Em 14 de julho de 1789, uma multidão parisiense tomou-a de assalto, matando o governador e libertando os prisioneiros. A data é hoje o **Dia da Bastilha**, feriado nacional francês.
 
-### The Storming of the Bastille (July 14, 1789)
-The Bastille was a royal fortress and prison that symbolized royal tyranny. On July 14, 1789, a Parisian mob stormed it, killing its governor and releasing its prisoners. This date is now celebrated as **Bastille Day**, France's national holiday.
+### A Declaração dos Direitos do Homem (agosto de 1789)
+A Assembleia Nacional aprovou este documento fundamental, proclamando que "o princípio de toda a soberania reside essencialmente na nação" e que todos os homens "nascem e permanecem livres e iguais em direitos".
 
-### The Declaration of the Rights of Man (August 1789)
-The National Assembly adopted this foundational document, proclaiming that "the principle of all sovereignty resides essentially in the nation" and that all men are "born and remain free and equal in rights."
+### O Terror (1793–1794)
+Sob o governo jacobino liderado por **Maximilien Robespierre**, a Revolução tornou-se violenta. Cerca de 17.000 pessoas foram oficialmente executadas na guilhotina e outras 10.000 morreram na prisão. Ironia: o próprio Robespierre acabou guilhotinado.
 
-### The Reign of Terror (1793–1794)
-Under the radical Jacobin government led by **Maximilien Robespierre**, the Revolution turned violent. An estimated 17,000 people were officially executed by guillotine, with another 10,000 dying in prison. Ironically, Robespierre himself was eventually arrested and guillotined.
+### A ascensão de Napoleão
+A instabilidade revolucionária acabou por conduzir à ascensão de **Napoleão Bonaparte**, que tomou o poder num golpe em 1799, encerrando o período revolucionário e iniciando a era napoleónica.
 
-### The Rise of Napoleon
-The Revolution's instability ultimately led to the rise of **Napoleon Bonaparte**, who seized power in a coup in 1799, ending the Revolutionary period and beginning the Napoleonic Era.
+## A guilhotina
 
-## The Guillotine
+A guilhotina tornou-se símbolo da violência revolucionária. Concebida pelo Dr. Joseph-Ignace Guillotin como método de execução mais "humano" (igual para todas as classes), foi usada para executar o rei Luís XVI, a rainha Maria Antonieta e milhares de outros durante o Terror.
 
-The guillotine became the symbol of the Revolution's violence. Designed by Dr. Joseph-Ignace Guillotin as a more humane method of execution (equal for all classes), it was used to execute King Louis XVI, Queen Marie Antoinette, and thousands of others during the Terror.
+## Legado
 
-## Legacy
+O impacto da Revolução Francesa na história mundial foi enorme:
 
-The French Revolution's impact on world history was enormous:
+- Espalhou os ideais de liberdade, igualdade e soberania popular pela Europa e pelo mundo
+- Inspirou revoluções na América Latina e na Europa
+- Conduziu às Guerras Napoleónicas, que redesenharam o mapa europeu
+- Estabeleceu o espectro político moderno de "esquerda" e "direita" (a partir da disposição de lugares na Assembleia Nacional)
+- Mostrou que pessoas comuns podiam derrubar estruturas de poder estabelecidas
 
-- It spread the ideals of liberty, equality, and popular sovereignty across Europe and the world
-- It inspired revolutions throughout Latin America and Europe
-- It led to the Napoleonic Wars, which reshaped the map of Europe
-- It established the modern political spectrum of "left" and "right" (from seating arrangements in the National Assembly)
-- It demonstrated that ordinary people could overthrow established power structures
-
-The Revolution's motto — **Liberté, Égalité, Fraternité** (Liberty, Equality, Fraternity) — remains France's national motto to this day.
+O lema da Revolução — **Liberté, Égalité, Fraternité** (Liberdade, Igualdade, Fraternidade) — permanece até hoje como lema nacional de França.
     `,
     category: "modern",
     period: "1789–1799",
     date: "2024-02-10",
     readTime: 8,
-    tags: ["France", "Revolution", "Napoleon", "Enlightenment", "Democracy"],
+    tags: ["França", "Revolução", "Napoleão", "Iluminismo", "Democracia"],
   },
   {
     slug: "world-war-ii",
-    title: "World War II: The Deadliest Conflict in History",
+    title: "Segunda Guerra Mundial: O conflito mais mortal da história",
     summary:
-      "World War II (1939–1945) was a global conflict involving most of the world's nations, resulting in 70–85 million deaths and reshaping the modern world.",
+      "A Segunda Guerra Mundial (1939–1945) foi um conflito global que envolveu a maioria das nações, causando 70–85 milhões de mortes e redefinindo o mundo moderno.",
     content: `
-## Overview
+## Visão geral
 
-World War II was a global war that lasted from 1939 to 1945. It involved the vast majority of the world's countries — including all of the great powers — forming two opposing military alliances: the **Allies** and the **Axis**. It was the deadliest conflict in human history, resulting in 70–85 million fatalities.
+A Segunda Guerra Mundial foi um conflito global entre 1939 e 1945. Envolveu a maioria dos países do mundo — incluindo todas as grandes potências — em duas alianças militares opostas: **Aliados** e **Eixo**. Foi o conflito mais mortal da história, com 70–85 milhões de mortos.
 
-## Causes
+## Causas
 
-### The Rise of Fascism
-The economic devastation of the Great Depression and the humiliating terms of the Treaty of Versailles (which ended World War I) created fertile ground for extremist ideologies. In Germany, **Adolf Hitler** and the Nazi Party rose to power in 1933, promising to restore German greatness.
+### Ascensão do fascismo
+A devastação económica da Grande Depressão e os termos humilhantes do Tratado de Versalhes (que encerrou a Primeira Guerra) criaram terreno fértil para ideologias extremistas. Na Alemanha, **Adolf Hitler** e o Partido Nazi chegaram ao poder em 1933 prometendo restaurar a grandeza alemã.
 
-### German Expansionism
-Hitler pursued an aggressive policy of territorial expansion. Germany remilitarized the Rhineland (1936), annexed Austria (1938), and seized Czechoslovakia (1938–1939). Each time, Britain and France pursued a policy of **appeasement**, hoping to avoid another war.
+### Expansionismo alemão
+Hitler perseguiu uma política agressiva de expansão territorial. A Alemanha remilitarizou a Renânia (1936), anexou a Áustria (1938) e ocupou a Checoslováquia (1938–1939). Reino Unido e França responderam com **apaziguamento**, tentando evitar nova guerra.
 
-### The Invasion of Poland
-On September 1, 1939, Germany invaded Poland. Britain and France, who had guaranteed Poland's independence, declared war on Germany two days later. World War II had begun.
+### Invasão da Polónia
+Em 1 de setembro de 1939, a Alemanha invadiu a Polónia. Reino Unido e França, que garantiam a independência polaca, declararam guerra dois dias depois. A Segunda Guerra Mundial começava.
 
-## Major Theaters
+## Principais frentes
 
-### Europe
-- **The Fall of France (1940)**: Germany's lightning war (*Blitzkrieg*) defeated France in just six weeks
-- **The Battle of Britain (1940)**: The RAF successfully defended Britain against the Luftwaffe in history's first major air campaign
-- **Operation Barbarossa (1941)**: Germany's invasion of the Soviet Union, the largest military operation in history
-- **D-Day (June 6, 1944)**: Allied forces landed on the beaches of Normandy, beginning the liberation of Western Europe
+### Europa
+- **Queda de França (1940)**: a guerra-relâmpago (*Blitzkrieg*) derrotou a França em apenas seis semanas
+- **Batalha de Inglaterra (1940)**: a RAF defendeu com sucesso o Reino Unido contra a Luftwaffe, na primeira grande campanha aérea da história
+- **Operação Barbarossa (1941)**: invasão da União Soviética, a maior operação militar da história
+- **Dia D (6 de junho de 1944)**: desembarque aliado na Normandia, iniciando a libertação da Europa Ocidental
 
-### The Pacific
-- **Pearl Harbor (December 7, 1941)**: Japan's surprise attack on the US naval base brought America into the war
-- **The Battle of Midway (1942)**: A decisive US naval victory that turned the tide in the Pacific
-- **Island Hopping**: The US strategy of capturing key Pacific islands to advance toward Japan
+### Pacífico
+- **Pearl Harbor (7 de dezembro de 1941)**: ataque surpresa japonês à base naval dos EUA levou à entrada americana na guerra
+- **Batalha de Midway (1942)**: vitória naval decisiva dos EUA que virou o rumo no Pacífico
+- **Salto de ilhas (Island Hopping)**: estratégia americana de conquistar ilhas-chave rumo ao Japão
 
-## The Holocaust
+## O Holocausto
 
-The Holocaust was the systematic, state-sponsored persecution and murder of six million Jews by the Nazi regime. The Nazis also murdered millions of others, including Roma, disabled people, Soviet civilians, and political opponents.
+O Holocausto foi a perseguição e assassinato sistemático de seis milhões de judeus pelo regime nazi. Milhões de outras pessoas — Roma, pessoas com deficiência, civis soviéticos, opositores políticos — também foram assassinadas.
 
-The Holocaust was carried out through mass shootings, gas vans, and ultimately **death camps** — industrial facilities designed for mass murder. The most notorious was **Auschwitz-Birkenau**, where approximately 1.1 million people were killed.
+O genocídio foi realizado através de fuzilamentos em massa, camiões de gás e, por fim, **campos de extermínio** — instalações industriais concebidas para matar. O mais infame foi **Auschwitz-Birkenau**, onde cerca de 1,1 milhão de pessoas foram mortas.
 
-## The End of the War
+## O fim da guerra
 
-### Victory in Europe (May 8, 1945)
-As Allied forces closed in from east and west, Hitler committed suicide in his Berlin bunker on April 30, 1945. Germany surrendered unconditionally on May 8, 1945 — **V-E Day** (Victory in Europe Day).
+### Vitória na Europa (8 de maio de 1945)
+Com os Aliados a avançar de leste e oeste, Hitler suicidou-se no bunker de Berlim a 30 de abril de 1945. A Alemanha rendeu-se incondicionalmente em 8 de maio — o **Dia da Vitória na Europa (V-E Day)**.
 
-### Victory in the Pacific (September 2, 1945)
-The US dropped atomic bombs on **Hiroshima** (August 6) and **Nagasaki** (August 9), killing an estimated 129,000–226,000 people. Japan surrendered on August 15, 1945 — **V-J Day** (Victory over Japan Day).
+### Vitória no Pacífico (2 de setembro de 1945)
+Os EUA lançaram bombas atómicas sobre **Hiroshima** (6 de agosto) e **Nagasaki** (9 de agosto), matando cerca de 129.000–226.000 pessoas. O Japão rendeu-se a 15 de agosto de 1945 — o **Dia da Vitória sobre o Japão (V-J Day)**.
 
-## Legacy
+## Legado
 
-World War II fundamentally reshaped the world:
+A Segunda Guerra Mundial redesenhou o mundo:
 
-- The **United Nations** was founded to prevent future conflicts
-- The **Cold War** began between the US and Soviet Union
-- **Decolonization** accelerated as European powers weakened
-- The **State of Israel** was established in 1948
-- **Nuclear weapons** changed the nature of warfare and international relations
-- The **Nuremberg Trials** established the principle of crimes against humanity
-- The **Marshall Plan** rebuilt Western Europe and created the foundation for the EU
+- A **Organização das Nações Unidas** foi criada para prevenir novos conflitos
+- Começou a **Guerra Fria** entre EUA e União Soviética
+- A **descolonização** acelerou à medida que as potências europeias enfraqueceram
+- O **Estado de Israel** foi fundado em 1948
+- **Armas nucleares** mudaram a natureza da guerra e das relações internacionais
+- Os **Julgamentos de Nuremberga** estabeleceram o princípio de crimes contra a humanidade
+- O **Plano Marshall** reconstruiu a Europa Ocidental e lançou bases para a UE
     `,
     category: "contemporary",
     period: "1939–1945",
     date: "2024-02-20",
     readTime: 10,
-    tags: ["WWII", "Hitler", "Holocaust", "Allies", "Axis", "Nuclear"],
+    tags: ["II Guerra", "Hitler", "Holocausto", "Aliados", "Eixo", "Nuclear"],
   },
   {
     slug: "ancient-greece",
-    title: "Ancient Greece: The Cradle of Western Civilization",
+    title: "Grécia Antiga: O berço da civilização ocidental",
     summary:
-      "Ancient Greece laid the foundations for Western philosophy, democracy, science, art, and literature — a legacy that endures to this day.",
+      "A Grécia Antiga lançou as bases da filosofia, democracia, ciência, arte e literatura ocidental — um legado que perdura até hoje.",
     content: `
-## Overview
+## Visão geral
 
-Ancient Greece was a northeastern Mediterranean civilization, existing from the Greek Dark Ages of the 12th–9th centuries BC to the end of classical antiquity (c. 600 AD). It is widely regarded as the foundational culture of Western civilization.
+A Grécia Antiga foi uma civilização do nordeste do Mediterrâneo, existindo desde a Idade das Trevas Grega (séculos XII–IX a.C.) até ao fim da Antiguidade Clássica (c. 600 d.C.). É amplamente considerada a cultura fundadora da civilização ocidental.
 
-## City-States (Poleis)
+## Cidades-Estado (Pólis)
 
-Unlike Egypt or Persia, ancient Greece was not a unified empire but a collection of independent **city-states** (poleis). Each city-state had its own government, laws, and culture. The most important were:
+Ao contrário do Egito ou da Pérsia, a Grécia antiga não era um império unificado, mas um conjunto de **cidades-estado** independentes (póleis). Cada pólis tinha governo, leis e cultura próprios. As mais importantes eram:
 
-- **Athens** — center of democracy, philosophy, and the arts
-- **Sparta** — a militaristic society focused on warfare and discipline
-- **Corinth** — a major commercial center
-- **Thebes** — rose to prominence in the 4th century BC
+- **Atenas** — centro de democracia, filosofia e artes
+- **Esparta** — sociedade militarista focada em guerra e disciplina
+- **Corinto** — grande centro comercial
+- **Tebas** — ganhou destaque no século IV a.C.
 
-## Democracy: Athens' Greatest Gift
+## Democracia: o maior legado de Atenas
 
-Athens is credited with inventing **democracy** (from Greek: *demos* = people, *kratos* = power). Under the reforms of **Cleisthenes** (508 BC), Athenian citizens could participate directly in government.
+Atenas é creditada como inventora da **democracia** (do grego: *demos* = povo, *kratos* = poder). Com as reformas de **Clístenes** (508 a.C.), os cidadãos atenienses podiam participar diretamente no governo.
 
-However, Athenian democracy had significant limitations — women, slaves, and foreigners could not participate. Still, the concept of citizen self-governance was revolutionary and has shaped political thought ever since.
+Contudo, havia limitações claras — mulheres, escravos e estrangeiros não participavam. Ainda assim, a ideia de autogoverno dos cidadãos foi revolucionária e moldou o pensamento político desde então.
 
-## Philosophy
+## Filosofia
 
-Ancient Greece produced some of history's greatest philosophers:
+A Grécia Antiga produziu alguns dos maiores filósofos da história:
 
-- **Socrates (470–399 BC)** — developed the Socratic method of inquiry; executed for "corrupting the youth"
-- **Plato (428–348 BC)** — student of Socrates; wrote *The Republic*; founded the Academy
-- **Aristotle (384–322 BC)** — student of Plato; tutor of Alexander the Great; wrote on virtually every subject
+- **Sócrates (470–399 a.C.)** — desenvolveu o método socrático de inquérito; executado por "corromper a juventude"
+- **Platão (428–348 a.C.)** — discípulo de Sócrates; autor de *A República*; fundador da Academia
+- **Aristóteles (384–322 a.C.)** — discípulo de Platão; tutor de Alexandre, o Grande; escreveu sobre quase tudo
 
-Their ideas about ethics, politics, metaphysics, and epistemology continue to influence Western thought.
+As suas ideias sobre ética, política, metafísica e epistemologia continuam a influenciar o pensamento ocidental.
 
-## The Persian Wars
+## Guerras Persas
 
-The Persian Wars (499–449 BC) were a series of conflicts between the Greek city-states and the Persian Empire. Key battles include:
+As Guerras Persas (499–449 a.C.) foram uma série de conflitos entre cidades-estado gregas e o Império Persa. Batalhas-chave incluem:
 
-- **Marathon (490 BC)** — Athens defeated a Persian invasion force; a messenger ran 26 miles to Athens to announce the victory (the origin of the marathon race)
-- **Thermopylae (480 BC)** — 300 Spartans and their allies held off a massive Persian army for three days
-- **Salamis (480 BC)** — the Greek navy decisively defeated the Persian fleet
+- **Maratona (490 a.C.)** — Atenas derrotou uma força invasora persa; um mensageiro correu cerca de 42 km para anunciar a vitória (origem da maratona)
+- **Termópilas (480 a.C.)** — 300 espartanos e aliados resistiram durante três dias a um exército persa massivo
+- **Salamina (480 a.C.)** — a marinha grega derrotou decisivamente a frota persa
 
-## Alexander the Great
+## Alexandre, o Grande
 
-**Alexander III of Macedon** (356–323 BC) was one of history's greatest military commanders. By the time of his death at age 32, he had created one of the largest empires in history, stretching from Greece to northwestern India.
+**Alexandre III da Macedónia** (356–323 a.C.) foi um dos maiores comandantes militares da história. Ao morrer, com 32 anos, tinha criado um dos maiores impérios de sempre, do Egito ao noroeste da Índia.
 
-His conquests spread Greek culture (Hellenism) throughout the Middle East and Central Asia, creating a cosmopolitan world that blended Greek, Persian, Egyptian, and Indian influences.
+As suas conquistas espalharam a cultura grega (helenismo) pelo Médio Oriente e Ásia Central, criando um mundo cosmopolita que fundia influências gregas, persas, egípcias e indianas.
 
-## Art and Architecture
+## Arte e arquitetura
 
-Greek art and architecture set standards that influenced Western art for millennia:
+A arte e a arquitetura gregas estabeleceram padrões que influenciaram o Ocidente durante milénios:
 
-- The **Parthenon** on the Acropolis of Athens remains one of the world's most admired buildings
-- Greek sculpture achieved unprecedented naturalism
-- Greek theater — both tragedy and comedy — established dramatic forms still used today
+- O **Partenon** na Acrópole de Atenas continua a ser um dos edifícios mais admirados do mundo
+- A escultura grega alcançou naturalismo sem precedentes
+- O teatro grego — tragédia e comédia — definiu formas dramáticas ainda usadas hoje
 
-## Legacy
+## Legado
 
-Ancient Greece's contributions to Western civilization are immeasurable:
+As contribuições da Grécia Antiga para a civilização ocidental são imensas:
 
-- **Democracy** and political philosophy
-- **Philosophy** and rational inquiry
-- **Mathematics** (Pythagoras, Euclid, Archimedes)
-- **Medicine** (Hippocrates — the Hippocratic Oath)
-- **History** as a discipline (Herodotus, Thucydides)
-- **Olympic Games** (first held in 776 BC)
-- **Literature** (Homer's *Iliad* and *Odyssey*)
+- **Democracia** e filosofia política
+- **Filosofia** e investigação racional
+- **Matemática** (Pitágoras, Euclides, Arquimedes)
+- **Medicina** (Hipócrates — Juramento Hipocrático)
+- **Historiografia** (Heródoto, Tucídides)
+- **Jogos Olímpicos** (primeira edição em 776 a.C.)
+- **Literatura** (*Ilíada* e *Odisseia* de Homero)
     `,
     category: "ancient",
-    period: "800 BC – 146 BC",
+    period: "800 a.C. – 146 a.C.",
     date: "2024-03-01",
     readTime: 9,
-    tags: ["Greece", "Athens", "Sparta", "Democracy", "Philosophy", "Alexander"],
+    tags: ["Grécia", "Atenas", "Esparta", "Democracia", "Filosofia", "Alexandre"],
   },
 ];
 

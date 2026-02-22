@@ -106,11 +106,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {/* Breadcrumb */}
       <nav className="text-sm text-gray-500 mb-6">
         <Link href="/" className="hover:text-amber-700">
-          Home
+          Início
         </Link>
         <span className="mx-2">›</span>
         <Link href="/articles" className="hover:text-amber-700">
-          Articles
+          Artigos
         </Link>
         <span className="mx-2">›</span>
         {category && (
@@ -137,7 +137,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               </span>
               <span className="text-sm text-gray-500">{article.period}</span>
               <span className="text-gray-300">•</span>
-              <span className="text-sm text-gray-500">{article.readTime} min read</span>
+              <span className="text-sm text-gray-500">{article.readTime} min de leitura</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">
@@ -154,20 +154,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             className={`float-right ml-6 mb-6 w-64 border-2 rounded-lg p-4 text-sm ${categoryBorderColors[article.category]}`}
           >
             <div className="font-bold text-gray-900 text-base mb-3 border-b border-gray-200 pb-2">
-              Quick Facts
+              Fatos rápidos
             </div>
             <table className="w-full text-xs">
               <tbody>
                 <tr className="border-b border-gray-100">
-                  <td className="py-1.5 font-semibold text-gray-600 pr-2">Period</td>
+                  <td className="py-1.5 font-semibold text-gray-600 pr-2">Período</td>
                   <td className="py-1.5 text-gray-800">{article.period}</td>
                 </tr>
                 <tr className="border-b border-gray-100">
-                  <td className="py-1.5 font-semibold text-gray-600 pr-2">Category</td>
+                  <td className="py-1.5 font-semibold text-gray-600 pr-2">Categoria</td>
                   <td className="py-1.5 text-gray-800">{category?.name}</td>
                 </tr>
                 <tr>
-                  <td className="py-1.5 font-semibold text-gray-600 pr-2 align-top">Tags</td>
+                  <td className="py-1.5 font-semibold text-gray-600 pr-2 align-top">Tópicos</td>
                   <td className="py-1.5">
                     <div className="flex flex-wrap gap-1">
                       {article.tags.map((tag) => (
@@ -196,7 +196,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           {/* Tags */}
           <div className="mt-10 pt-6 border-t border-gray-200">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm font-semibold text-gray-600">Topics:</span>
+              <span className="text-sm font-semibold text-gray-600">Tópicos:</span>
               {article.tags.map((tag) => (
                 <span
                   key={tag}
@@ -211,7 +211,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           {/* Related Articles */}
           {relatedArticles.length > 0 && (
             <div className="mt-10 pt-6 border-t border-gray-200">
-              <h3 className="text-lg font-bold text-gray-900 mb-4">Related Articles</h3>
+              <h3 className="text-lg font-bold text-gray-900 mb-4">Artigos relacionados</h3>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {relatedArticles.map((related) => (
                   <Link
@@ -236,7 +236,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           {headings.length > 0 && (
             <div className="bg-white rounded-xl border border-gray-200 p-5 sticky top-4">
               <h3 className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">
-                Contents
+                Conteúdo
               </h3>
               <ol className="space-y-1">
                 {headings.map((heading, i) => (
@@ -258,7 +258,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           {/* All Articles in Category */}
           <div className="bg-white rounded-xl border border-gray-200 p-5">
             <h3 className="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wide">
-              More in {category?.name}
+              Mais em {category?.name}
             </h3>
             <div className="space-y-2">
               {getArticlesByCategory(article.category).map((a) => (
@@ -280,7 +280,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               href={`/categories/${article.category}`}
               className="block mt-3 text-xs text-amber-700 hover:text-amber-800 font-medium"
             >
-              View all in {category?.name} →
+              Ver todos em {category?.name} →
             </Link>
           </div>
         </aside>

@@ -18,8 +18,8 @@ const categoryDotColors: Record<string, string> = {
 };
 
 export const metadata = {
-  title: "All Articles — Historia Wiki",
-  description: "Browse all history articles on Historia Wiki.",
+  title: "Todos os Artigos — Historia Wiki",
+  description: "Explore todos os artigos de história na Historia Wiki.",
 };
 
 export default function ArticlesPage() {
@@ -28,16 +28,16 @@ export default function ArticlesPage() {
       {/* Breadcrumb */}
       <nav className="text-sm text-gray-500 mb-6">
         <Link href="/" className="hover:text-amber-700">
-          Home
+          Início
         </Link>
         <span className="mx-2">›</span>
-        <span className="text-gray-900">All Articles</span>
+        <span className="text-gray-900">Todos os Artigos</span>
       </nav>
 
       <div className="flex items-start justify-between mb-8">
         <div>
-          <h1 className="text-3xl font-bold text-gray-900">All Articles</h1>
-          <p className="text-gray-500 mt-1">{articles.length} articles across all historical periods</p>
+          <h1 className="text-3xl font-bold text-gray-900">Todos os Artigos</h1>
+          <p className="text-gray-500 mt-1">{articles.length} artigos em todos os períodos históricos</p>
         </div>
       </div>
 
@@ -45,13 +45,13 @@ export default function ArticlesPage() {
         {/* Sidebar Filter */}
         <aside className="lg:col-span-1">
           <div className="bg-white rounded-xl border border-gray-200 p-5 sticky top-4">
-            <h3 className="font-bold text-gray-900 mb-4">Filter by Period</h3>
+            <h3 className="font-bold text-gray-900 mb-4">Filtrar por período</h3>
             <div className="space-y-2">
               <Link
                 href="/articles"
                 className="flex items-center justify-between py-1.5 group"
               >
-                <span className="text-sm text-amber-700 font-medium">All Periods</span>
+                <span className="text-sm text-amber-700 font-medium">Todos os períodos</span>
                 <span className="text-xs bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">
                   {articles.length}
                 </span>
@@ -97,7 +97,7 @@ export default function ArticlesPage() {
                     >
                       {category?.name}
                     </span>
-                    <span className="text-xs text-gray-400">{article.readTime} min read</span>
+                   <span className="text-xs text-gray-400">{article.readTime} min de leitura</span>
                   </div>
 
                   <h2 className="text-base font-bold text-gray-900 mb-2 group-hover:text-amber-700 transition-colors leading-snug">
@@ -108,19 +108,19 @@ export default function ArticlesPage() {
                     {article.summary}
                   </p>
 
-                  <div className="flex items-center justify-between">
-                    <div className="flex flex-wrap gap-1">
-                      {article.tags.slice(0, 2).map((tag) => (
-                        <span
-                          key={tag}
-                          className="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                    <span className="text-xs text-gray-400">{article.period}</span>
-                  </div>
+                   <div className="flex items-center justify-between">
+                     <div className="flex flex-wrap gap-1">
+                       {article.tags.slice(0, 2).map((tag) => (
+                         <span
+                           key={tag}
+                           className="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded"
+                         >
+                           {tag}
+                         </span>
+                       ))}
+                     </div>
+                     <span className="text-xs text-gray-400">{article.period}</span>
+                   </div>
                 </Link>
               );
             })}

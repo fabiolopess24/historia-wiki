@@ -23,6 +23,7 @@ The project is a fully functional history encyclopedia blog built with Next.js 1
 - [x] /categories/[slug] filtered article listing
 - [x] /timeline chronological article view
 - [x] Navigation header and footer with links
+- [x] Translated entire website to Portuguese (pt-PT)
 
 ## Current Structure
 

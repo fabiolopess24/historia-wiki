@@ -2,16 +2,16 @@ import Link from "next/link";
 import { articles } from "@/lib/articles";
 
 export const metadata = {
-  title: "Historical Timeline — Historia Wiki",
-  description: "Explore history chronologically from ancient times to the present.",
+  title: "Linha do Tempo Histórica — Historia Wiki",
+  description: "Explore a história cronologicamente, da Antiguidade ao presente.",
 };
 
 const categoryColors: Record<string, { dot: string; badge: string; label: string }> = {
-  ancient: { dot: "bg-amber-500", badge: "bg-amber-100 text-amber-800 border-amber-200", label: "Ancient" },
+  ancient: { dot: "bg-amber-500", badge: "bg-amber-100 text-amber-800 border-amber-200", label: "Antiguidade" },
   medieval: { dot: "bg-green-500", badge: "bg-green-100 text-green-800 border-green-200", label: "Medieval" },
-  modern: { dot: "bg-blue-500", badge: "bg-blue-100 text-blue-800 border-blue-200", label: "Modern" },
-  contemporary: { dot: "bg-red-500", badge: "bg-red-100 text-red-800 border-red-200", label: "Contemporary" },
-  civilizations: { dot: "bg-purple-500", badge: "bg-purple-100 text-purple-800 border-purple-200", label: "Civilizations" },
+  modern: { dot: "bg-blue-500", badge: "bg-blue-100 text-blue-800 border-blue-200", label: "Moderna" },
+  contemporary: { dot: "bg-red-500", badge: "bg-red-100 text-red-800 border-red-200", label: "Contemporânea" },
+  civilizations: { dot: "bg-purple-500", badge: "bg-purple-100 text-purple-800 border-purple-200", label: "Civilizações" },
 };
 
 // Sort articles by approximate start year
@@ -33,16 +33,16 @@ export default function TimelinePage() {
       {/* Breadcrumb */}
       <nav className="text-sm text-gray-500 mb-6">
         <Link href="/" className="hover:text-amber-700">
-          Home
+          Início
         </Link>
         <span className="mx-2">›</span>
-        <span className="text-gray-900">Timeline</span>
+        <span className="text-gray-900">Linha do tempo</span>
       </nav>
 
       <div className="mb-10">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Historical Timeline</h1>
+        <h1 className="text-3xl font-bold text-gray-900 mb-2">Linha do Tempo Histórica</h1>
         <p className="text-gray-500">
-          Explore history chronologically — from the earliest civilizations to the modern era.
+          Explore a história de forma cronológica — das primeiras civilizações até à era moderna.
         </p>
       </div>
 
@@ -122,13 +122,13 @@ export default function TimelinePage() {
             href="/articles"
             className="bg-amber-700 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-800 transition-colors text-sm"
           >
-            All Articles
+            Todos os artigos
           </Link>
           <Link
             href="/categories"
             className="border border-amber-300 text-amber-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-amber-50 transition-colors text-sm"
           >
-            Browse Categories
+            Explorar categorias
           </Link>
         </div>
       </div>
